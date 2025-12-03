@@ -1,0 +1,48 @@
+
+.contador-container {
+  background-color: #6ff593;
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.text-area-estilizado {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  resize: vertical;
+  box-sizing: border-box; 
+  font-size: 16px;
+}
+
+.resultados p {
+  margin: 5px 0;
+  padding: 5px;
+  border-radius: 3px;
+}
+
+
+.indicador.verde {
+  background-color: #e6ffe6; 
+  color: #008000; 
+  font-weight: bold;
+}
+
+.indicador.amarillo {
+  background-color: #ffffe6; 
+  color: #999900; 
+  font-weight: bold;
+}
+
+.indicador.rojo {
+  background-color: #ffe6e6;
+  color: #cc0000; 
+  font-weight: bold;
+}
